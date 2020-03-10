@@ -1,6 +1,6 @@
 # Trauksmes sensors
 ### Apraksts
-Šis projekts ir par trauksmes sensoru, kas darbojas kā signalizācija. Viņs aktivizējās uz jebkura objekta tuvošanos.
+Šis projekts ir par trauksmes sennsoru jeb signalizāciju, kurā Sistēma izmanto PIR sensoru, lai noteiktu kustību un nosūtītu uz Feather Huzzah, kas savukārt vienlaikus iedarbina signālu un gaismas signālu.
 
 ### Sastāvdaļas un piederumi, kuri būs nepieciešami
 * PIR motion sensor (**1x**)
