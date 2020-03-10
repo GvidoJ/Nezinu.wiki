@@ -3,10 +3,11 @@
 Šis projekts ir par trauksmes ensoru, kas darbojas kā signalizācija. Viņs aktivizējās uz jebkura objekta tuvošanos.
 
 ### Sastāvdaļas un piederumi, kuri būs nepieciešami
-* PIR motion sensor
-* Buzzer module
-* LED (Light Emitting Diode
-* Adafruit Feather Huzzah
+* PIR motion sensor (1x)
+* Buzzer module (1x)
+* LED (Light Emitting Diode (1x)
+* Adafruit Feather Huzzah (1x)
+* Vadi (8x)
 
 ### Bildes
 ![image](https://user-images.githubusercontent.com/55050053/76290700-505b0880-62b4-11ea-8b46-ef4384c4b324.png)
