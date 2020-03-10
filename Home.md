@@ -1,6 +1,6 @@
 # Trauksmes sensors
 ### Apraksts
-Šis projekts ir par trauksmes ensoru, kas darbojas kā signalizācija. Viņs aktivizējās uz jebkura objekta tuvošanos.
+Šis projekts ir par trauksmes sensoru, kas darbojas kā signalizācija. Viņs aktivizējās uz jebkura objekta tuvošanos.
 
 ### Sastāvdaļas un piederumi, kuri būs nepieciešami
 * PIR motion sensor (**1x**)
